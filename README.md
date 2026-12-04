@@ -1,1 +1,0 @@
-# ARRAY-example3
